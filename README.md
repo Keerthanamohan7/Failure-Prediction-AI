@@ -116,3 +116,7 @@ What-if analysis requires a saved five-category risk assessment. It applies docu
 - `POST` and `GET /projects/{project_id}/what-if` — Deterministic What-if scenario analysis
 - `GET /projects/{project_id}/report` — Aggregated project report
 - `POST` and `GET /projects/{project_id}/comprehensive-report` — Saved Milestone 1–4 comprehensive report snapshot
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
